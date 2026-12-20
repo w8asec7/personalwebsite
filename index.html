@@ -5,77 +5,60 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rishi Nigam | Case File</title>
     <meta name="description" content="Rishi Nigam: CS student at UT Austin, founder of EduPath LLC, and developer who follows every bug to its source.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&family=Special+Elite&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-    <!-- Intro: the case opens in a terminal -->
-    <div class="intro" id="intro" aria-hidden="true">
-        <div class="intro-terminal">
-            <div class="term-bar"><span></span><span></span><span></span><em>~/cases/open</em></div>
-            <pre class="term-body" id="term-body"></pre>
+    <nav class="mast">
+        <a href="#home" class="brand"><span>RN</span> Rishi Nigam</a>
+        <div id="links">
+            <a href="#dossier">Dossier</a><a href="#timeline">Experience</a>
+            <a href="#cases">Projects</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a>
         </div>
-        <p class="intro-skip">click anywhere to skip</p>
-    </div>
-
-    <!-- Navigation -->
-    <nav class="nav">
-        <a href="#home" class="nav-logo"><span class="nav-case">CASE</span> #0x524E</a>
-        <div class="nav-links">
-            <a href="#dossier"><span>01</span> Dossier</a>
-            <a href="#timeline"><span>02</span> Timeline</a>
-            <a href="#cases"><span>03</span> Cases</a>
-            <a href="#toolkit"><span>04</span> Toolkit</a>
-            <a href="#contact"><span>05</span> Contact</a>
-        </div>
-        <div class="nav-progress" aria-hidden="true"><span id="progress"></span></div>
+        <button class="play" data-play><span>♥</span> Play a hand</button>
+        <button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu">☰</button>
     </nav>
-
-    <!-- Hero -->
-    <header id="home" class="hero">
-        <div class="hero-grid">
-            <div class="hero-content">
-                <p class="hero-eyebrow reveal">Open investigation &middot; Austin, TX</p>
-                <h1 class="reveal">Rishi <span class="accent">Nigam</span></h1>
-                <p class="hero-catch reveal" aria-live="polite">
-                    <span class="prompt">&gt;</span> <span id="catchphrase">I don't read minds. I read stack traces.</span><span class="caret" aria-hidden="true"></span>
-                </p>
-                <p class="hero-subtitle reveal">I'm a computer science student at UT Austin who loves solving problems for people. Whether it's helping students find their classes or training firefighters in VR, I build things that actually get used.</p>
-                <div class="hero-actions reveal">
-                    <a class="btn btn-primary" href="#cases">Review the Evidence</a>
-                    <a class="btn btn-ghost" href="#contact">Report a Bug</a>
-                </div>
-            </div>
-
-            <div class="hero-board">
-                <svg class="hero-string" aria-hidden="true">
-                    <path class="rope" id="hero-rope-a" pathLength="1" />
-                    <path class="rope" id="hero-rope-b" pathLength="1" />
-                </svg>
-                <span class="pin pin-hero" data-pin aria-hidden="true"></span>
-                <figure class="polaroid">
-                    <span class="tape" aria-hidden="true"></span>
-                    <img src="profile.jpg" alt="Rishi Nigam in front of the Austin skyline">
-                    <figcaption>Subject: R. Nigam</figcaption>
-                </figure>
-                <div class="sticky sticky-a">
-                    <span class="pin" data-pin aria-hidden="true"></span>
-                    last seen:<br>shipping to prod
-                </div>
-                <div class="sticky sticky-b">
-                    <span class="pin" data-pin aria-hidden="true"></span>
-                    motive:<br>&ldquo;make it useful&rdquo;
-                </div>
-            </div>
+    <header id="home" class="cover">
+      <div class="spread">
+        <div class="bio">
+          <div class="serial">Case file &nbsp; Nº 0x524E</div>
+          <h1>Rishi <em>Nigam</em></h1>
+          <p class="role">Software Engineer &amp; Founder</p>
+          <p class="summary">I study computer science at UT Austin and run EduPath. I build software that helps students navigate schools and firefighters train in VR.</p>
+          <div class="actions"><a href="#cases">View projects <span>↗</span></a><a href="#contact">Get in touch <span>→</span></a></div>
         </div>
-        <a href="#dossier" class="scroll-indicator" aria-label="Scroll down">
-            <span>follow the trail</span>&darr;
-        </a>
+        <div class="evidence">
+          <svg class="case-thread" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M-4 104 L4 30 Q50 21 94 10 L89 72 140 42" />
+            <circle cx="4" cy="30" r="1.6"/><circle cx="94" cy="10" r="1.6"/>
+          </svg>
+          <div class="manila" aria-hidden="true"><span>FILE 01</span></div>
+          <figure><img fetchpriority="high" src="profile.jpg" alt="Rishi Nigam overlooking Austin at night"><figcaption>Rishi Nigam <small>EXH. 01</small></figcaption><i></i></figure>
+          <div class="card-reverse" aria-hidden="true">✦</div>
+          <button class="queen" data-play aria-label="Play follow the queen"><span>Q<br>♥</span>♥<span>Q<br>♥</span></button>
+          <div class="mark" aria-hidden="true"><svg viewBox="0 0 244 324" aria-hidden="true" fill="currentColor">
+ <defs><filter id="paint" x="-10%" y="-10%" width="120%" height="120%">
+ <feTurbulence type="fractalNoise" baseFrequency=".16" numOctaves="3" result="grain"/>
+ <feDisplacementMap in="SourceGraphic" in2="grain" scale="4.7"/></filter></defs>
+ <g filter="url(#paint)">
+ <path d="M67 12 Q76 -2 92 4 C165 16 242 76 239 159 Q242 218 190 272 Q164 298 126 302 L122 307 117 301 94 298 93 320 89 321 86 296 Q45 282 35 263 L32 279 28 275 29 255 C-13 185 -11 95 61 60 Q108 34 120 53 Q122 61 101 66 C26 89 2 144 30 219 Q55 284 120 286 C201 291 248 154 204 95 Q165 33 78 18Z"/>
+ <path d="M60 158 Q68 114 102 120 L113 129 Q93 140 91 166 L89 185 85 181 82 157 79 187 76 165 72 164 73 203 68 204Z"/>
+ <path d="M140 124 Q173 106 194 140 L196 185 192 186 188 145 184 146 184 187 180 183 178 149 174 153 173 192 168 186 166 151 155 137 146 135Z"/>
+ <path d="M59 213 Q62 208 72 217 Q89 234 128 232 Q155 234 169 209 Q177 201 182 214 Q183 224 162 244 L160 263 156 264 153 251 135 252 130 258 94 254 91 260 86 258 84 247 79 248 77 259 73 257 72 244 Q57 224 59 213Z"/>
+ </g></svg></div>
+        </div>
+      </div>
+      <div class="trail"><a href="#dossier">↓　Follow the trail</a><i></i>Austin, TX</div>
     </header>
-
+    <dialog id="table" aria-labelledby="game-title">
+        <button id="close" aria-label="Close game">×</button>
+        <div class="serial">Patrick Jane’s table　 /　 The Mentalist</div>
+        <h2 id="game-title">Follow the <em>Queen</em></h2>
+        <div id="score"></div>
+        <div id="hand"></div>
+        <p id="status" role="status"></p>
+        <button id="deal"></button>
+        <label><input type="checkbox" id="slow"> Step through each swap</label>
+    </dialog>
     <main>
 
         <!-- Dossier (About + Education) -->
@@ -84,7 +67,7 @@
                 <header class="section-head reveal">
                     <p class="kicker">// 01 &mdash; The Dossier</p>
                     <h2>Subject: <em>Rishi Nigam</em></h2>
-                    <p class="lede">An interesting case. Keep scrolling&hellip; the file opens.</p>
+                    <p class="lede">Education, background and a few telling details.</p>
                 </header>
 
                 <div class="folder" id="folder">
@@ -111,15 +94,6 @@
                             <p class="margin-note">note: he builds things people actually use. Underline that. It explains everything that follows.</p>
                         </article>
 
-                        <div class="folder-cover" aria-hidden="true">
-                            <div class="cover-label">
-                                <span class="cover-small">Case file</span>
-                                <span class="cover-name">Rishi Nigam</span>
-                                <span class="cover-small">N&ordm; 0x524E &middot; Austin, TX</span>
-                            </div>
-                            <span class="cover-stamp">Classified</span>
-                            <span class="cover-hint">keep scrolling, it opens &rarr;</span>
-                        </div>
                     </div>
                 </div>
 
@@ -277,7 +251,7 @@
                 <div class="board" id="board">
                     <svg class="board-string" aria-hidden="true"><path class="rope" id="board-rope" pathLength="1" /></svg>
 
-                    <article class="case-card cc-1" data-whisper="A local LLM writing résumés. Even the evidence is self-aware.">
+                    <article class="case-card cc-1">
                         <span class="pin" data-pin aria-hidden="true"></span>
                         <span class="cc-peek" aria-hidden="true"></span>
                         <div class="cc-tab">Case N&ordm; 001</div>
@@ -294,7 +268,7 @@
                         </div>
                     </article>
 
-                    <article class="case-card cc-2" data-whisper="Dijkstra in a high school hallway. Nobody's late on your watch.">
+                    <article class="case-card cc-2">
                         <span class="pin" data-pin aria-hidden="true"></span>
                         <span class="cc-peek" aria-hidden="true"></span>
                         <div class="cc-tab">Case N&ordm; 002</div>
@@ -311,7 +285,7 @@
                         </div>
                     </article>
 
-                    <article class="case-card cc-3" data-whisper="It learned to race from raw distance sensors. No crystal ball required.">
+                    <article class="case-card cc-3">
                         <span class="pin" data-pin aria-hidden="true"></span>
                         <span class="cc-peek" aria-hidden="true"></span>
                         <div class="cc-tab">Case N&ordm; 003</div>
@@ -328,7 +302,7 @@
                         </div>
                     </article>
 
-                    <article class="case-card cc-4" data-whisper="You're investigating the investigation. Very meta. I like you.">
+                    <article class="case-card cc-4">
                         <span class="pin" data-pin aria-hidden="true"></span>
                         <span class="cc-peek" aria-hidden="true"></span>
                         <div class="cc-tab">Case N&ordm; 004</div>
@@ -336,7 +310,7 @@
                             <p class="cc-codename">&ldquo;The Recursive Website&rdquo;</p>
                             <h3 class="cc-title">Personal Website</h3>
                             <p class="cc-dates">2025 to Present</p>
-                            <p class="cc-summary">This site: a hand built, fully responsive case file with scroll driven folders, red thread, and no frameworks.</p>
+                            <p class="cc-summary">This site: a hand built, fully responsive case file with a card game, red thread, and no frameworks.</p>
                             <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
                             <div class="cc-foot">
                                 <span class="stamp stamp-here">You are here</span>
@@ -344,7 +318,7 @@
                         </div>
                     </article>
                 </div>
-                <p class="board-foot">click a file to open it. the thread doesn't lie.</p>
+                <p class="board-foot">Follow the thread. Open a project to see the code.</p>
             </div>
         </section>
 
@@ -357,12 +331,12 @@
                         <h2>Instruments <em>of deduction</em></h2>
                         <p class="lede">An impressive collection of tools. Not a single crystal ball.</p>
                     </div>
-                    <div class="deck" id="deck" aria-hidden="true">
+                    <button class="deck" id="deck" data-play aria-label="Play follow the queen">
                         <span class="deck-card"></span>
                         <span class="deck-card"></span>
                         <span class="deck-card"></span>
-                        <span class="deck-note">pick a card&hellip;</span>
-                    </div>
+                        <span class="deck-note">play a hand ↗</span>
+                    </button>
                 </header>
 
                 <ul class="skill-grid" id="skill-grid">
@@ -447,11 +421,11 @@
             <div class="wrapper">
                 <header class="section-head reveal">
                     <p class="kicker">// 05 &mdash; The Reveal</p>
-                    <h2>Shall we debug <em>something together?</em></h2>
+                    <h2>Let’s <em>work together.</em></h2>
                 </header>
                 <div class="contact-body">
                     <div>
-                        <p class="contact-lead reveal">Interested in working together or just want to say hi? Reach out anytime. I promise not to read your mind.</p>
+                        <p class="contact-lead reveal">Have a project in mind or a question about my work? Send me a note. I’d love to hear what you’re building.</p>
                         <div class="contact-links reveal">
                             <a href="mailto:rishi.nigam4912@gmail.com"><span>@</span> rishi.nigam4912@gmail.com</a>
                             <a href="https://www.linkedin.com/in/rishinigam07" target="_blank" rel="noopener"><span>in</span> LinkedIn</a>
@@ -460,8 +434,8 @@
                     </div>
                     <figure class="builder-note reveal">
                         <span class="pin" aria-hidden="true"></span>
-                        <p class="builder-label">Statement of the suspect</p>
-                        <blockquote>&ldquo;I&rsquo;m not just a coder, I&rsquo;m a <em>builder</em>.&rdquo;</blockquote>
+                        <p class="builder-label">Field note</p>
+                        <blockquote>The best part of building a campus map? Watching someone <em>find their class.</em></blockquote>
                         <figcaption>&mdash; Rishi Nigam</figcaption>
                     </figure>
                 </div>
@@ -469,39 +443,31 @@
         </section>
 
         <!-- Finale -->
-        <section class="finale" id="finale" aria-label="Closing quote">
+        <section class="finale" id="finale" aria-label="End of case file">
             <span class="f-line" aria-hidden="true"></span>
-            <blockquote class="f-quote" id="f-quote">There's no such thing as magic code. Only people who read the logs.</blockquote>
-            <button class="wink" id="wink" type="button" aria-label="A winking face. Click it.">
-                <svg viewBox="0 0 200 200" fill="none" aria-hidden="true">
-                    <defs>
-                        <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
-                            <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="7" />
-                            <feDisplacementMap in="SourceGraphic" scale="4.5" />
-                        </filter>
-                    </defs>
-                    <g filter="url(#rough)" stroke-linecap="round" stroke-linejoin="round">
-                        <path class="w-stroke w-face" pathLength="1" d="M104 19C150 18 184 56 181 103C178 150 142 183 96 181C50 179 17 143 21 96C25 52 60 21 108 22" />
-                        <path class="w-stroke w-eye" pathLength="1" d="M72 64C69 74 69 87 73 99" />
-                        <g class="w-right">
-                            <path class="w-stroke w-eye w-eye-open" pathLength="1" d="M127 63C125 74 126 87 129 98" />
-                            <path class="w-stroke w-eye w-eye-shut" pathLength="1" d="M110 84C120 74 136 74 146 84" />
-                        </g>
-                        <path class="w-stroke w-mouth" pathLength="1" d="M53 122C70 150 128 158 152 112" />
-                    </g>
-                </svg>
+            <blockquote class="f-quote" id="f-quote">One last observation.</blockquote>
+            <button class="wink" id="wink" type="button" aria-label="Play Follow the Queen">
+                <svg viewBox="0 0 244 324" aria-hidden="true" fill="currentColor">
+ <defs><filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+ <feTurbulence type="fractalNoise" baseFrequency=".16" numOctaves="3" result="grain"/>
+ <feDisplacementMap in="SourceGraphic" in2="grain" scale="4.7"/></filter></defs>
+ <g filter="url(#rough)">
+ <path d="M67 12 Q76 -2 92 4 C165 16 242 76 239 159 Q242 218 190 272 Q164 298 126 302 L122 307 117 301 94 298 93 320 89 321 86 296 Q45 282 35 263 L32 279 28 275 29 255 C-13 185 -11 95 61 60 Q108 34 120 53 Q122 61 101 66 C26 89 2 144 30 219 Q55 284 120 286 C201 291 248 154 204 95 Q165 33 78 18Z"/>
+ <path d="M60 158 Q68 114 102 120 L113 129 Q93 140 91 166 L89 185 85 181 82 157 79 187 76 165 72 164 73 203 68 204Z"/>
+ <path d="M140 124 Q173 106 194 140 L196 185 192 186 188 145 184 146 184 187 180 183 178 149 174 153 173 192 168 186 166 151 155 137 146 135Z"/>
+ <path d="M59 213 Q62 208 72 217 Q89 234 128 232 Q155 234 169 209 Q177 201 182 214 Q183 224 162 244 L160 263 156 264 153 251 135 252 130 258 94 254 91 260 86 258 84 247 79 248 77 259 73 257 72 244 Q57 224 59 213Z"/>
+ </g></svg>
             </button>
-            <p class="f-after f-a1">The rest is just console.log().</p>
-            <p class="f-after f-a2">Case closed. <span>For now.</span></p>
+            <p class="f-after f-a1"><button data-play>Play Follow the Queen ↗</button></p>
+            <p class="f-after f-a2"><a href="#home">Back to the top ↑</a></p>
         </section>
 
     </main>
 
     <footer>
-        <p>&copy; 2026 Rishi Nigam. Made in Austin, TX. No bugs were harmed in the making of this case file.</p>
+        <p>&copy; 2026 Rishi Nigam. Made in Austin, TX.</p>
     </footer>
 
-    <div class="whisper" id="whisper" role="status" aria-live="polite"></div>
 
     <script src="script.js"></script>
 </body>
